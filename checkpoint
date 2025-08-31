@@ -1,0 +1,2 @@
+model_checkpoint_path: "accidents_weights_new.tf"
+all_model_checkpoint_paths: "accidents_weights_new.tf"
